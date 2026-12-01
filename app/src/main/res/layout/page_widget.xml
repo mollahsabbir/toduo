@@ -1,0 +1,7 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="0dp" android:contentDescription="Open ToDuo on both displays">
+    <ImageView android:id="@+id/widget_page" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scaleType="fitCenter" android:adjustViewBounds="true" android:src="@drawable/widget_blank"
+        android:contentDescription="Saved page preview. Open ToDuo on both displays." />
+</FrameLayout>
